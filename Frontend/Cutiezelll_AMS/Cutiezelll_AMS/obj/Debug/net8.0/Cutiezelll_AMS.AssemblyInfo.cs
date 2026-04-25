@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Cutiezelll_AMS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e8e036654742cac49456b3e98d44007d682a4374")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cc553d8765221856783f6a31128d16452a11797d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Cutiezelll_AMS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Cutiezelll_AMS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

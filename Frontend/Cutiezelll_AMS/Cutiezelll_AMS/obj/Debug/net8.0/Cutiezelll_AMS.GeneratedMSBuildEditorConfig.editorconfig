@@ -20,16 +20,64 @@ build_property._RazorSourceGeneratorDebug =
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Home/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Models/AdminAttendanceModels.cshtml]
+build_metadata.AdditionalFiles.TargetPath = TW9kZWxzXEFkbWluQXR0ZW5kYW5jZU1vZGVscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Home/Privacy.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Models/AdminCoursesModels.cshtml]
+build_metadata.AdditionalFiles.TargetPath = TW9kZWxzXEFkbWluQ291cnNlc01vZGVscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Shared/Error.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Models/AdminLogInModels.cshtml]
+build_metadata.AdditionalFiles.TargetPath = TW9kZWxzXEFkbWluTG9nSW5Nb2RlbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Models/AdminStudentModels.cshtml]
+build_metadata.AdditionalFiles.TargetPath = TW9kZWxzXEFkbWluU3R1ZGVudE1vZGVscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Models/AdminTeacherModels.cshtml]
+build_metadata.AdditionalFiles.TargetPath = TW9kZWxzXEFkbWluVGVhY2hlck1vZGVscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/AdminAttendance/AdminAttendance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5BdHRlbmRhbmNlXEFkbWluQXR0ZW5kYW5jZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/AdminCourses/AdminCourses.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5Db3Vyc2VzXEFkbWluQ291cnNlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/AdminLogIn/AdminLogIn.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5Mb2dJblxBZG1pbkxvZ0luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/AdminStudent/AdminStudent.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5TdHVkZW50XEFkbWluU3R1ZGVudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/AdminTeacher/AdminTeacher.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5UZWFjaGVyXEFkbWluVGVhY2hlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Shared/_AdminAttendanceLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BZG1pbkF0dGVuZGFuY2VMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Shared/_AdminCoursesLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BZG1pbkNvdXJzZXNMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Shared/_AdminLogInLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BZG1pbkxvZ0luTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Shared/_AdminStudentLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BZG1pblN0dWRlbnRMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Shared/_AdminTeacherLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BZG1pblRlYWNoZXJMYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Shared/_ValidationScriptsPartial.cshtml]
@@ -43,7 +91,3 @@ build_metadata.AdditionalFiles.CssScope =
 [C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/USER/Desktop/Estimo/Frontend/Cutiezelll_AMS/Cutiezelll_AMS/Views/Shared/_Layout.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = b-slr69md12h
