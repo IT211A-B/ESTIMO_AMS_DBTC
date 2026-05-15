@@ -1,0 +1,650 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\js\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\js\\login.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\css\\attendance.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\css\\attendance.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\css\\courses.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\css\\courses.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\css\\student.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\css\\student.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\teachers\\teachers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\teachers\\teachers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\student\\student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\student\\student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\shared\\_courseslayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\shared\\_courseslayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\models\\coursesmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\models\\coursesmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\courses\\courses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\courses\\courses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\js\\courses.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\js\\courses.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\attendance\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\attendance\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\css\\teachers.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\css\\teachers.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\js\\teachers.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\js\\teachers.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\shared\\_attendancelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\shared\\_attendancelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\shared\\_studentlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\shared\\_studentlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\shared\\_teacherslayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\shared\\_teacherslayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\models\\studentmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\models\\studentmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\models\\teachersmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\models\\teachersmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\models\\apimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\models\\apimodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\models\\attendancemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\models\\attendancemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\js\\attendance.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\js\\attendance.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\service\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\service\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\models\\loginmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\models\\loginmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\js\\student.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\js\\student.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\images\\background.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\images\\background.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\Downloads\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|c:\\users\\user\\desktop\\ams\\estimo_ams_dbtc\\frontend\\ams\\ams\\wwwroot\\css\\login.css||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E30B1DE-B903-4302-9394-7E9A9DF53CF7}|AMS\\AMS.csproj|solutionrelative:ams\\wwwroot\\css\\login.css||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Teachers.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Teachers\\Teachers.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Teachers\\Teachers.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Teachers\\Teachers.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Teachers\\Teachers.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T02:45:52.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_CoursesLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_CoursesLayout.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Shared\\_CoursesLayout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_CoursesLayout.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Shared\\_CoursesLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-14T10:46:04.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Student\\Student.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Student\\Student.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Student\\Student.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Student\\Student.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-14T06:08:44.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.css",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Student.css",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\css\\Student.css",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Student.css",
+              "RelativeToolTip": "AMS\\wwwroot\\css\\Student.css",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAiwNkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T06:10:37.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Courses.css",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Courses.css",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\css\\Courses.css",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Courses.css",
+              "RelativeToolTip": "AMS\\wwwroot\\css\\Courses.css",
+              "ViewState": "AgIAANMAAAAAAAAAAAAAAOkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T10:43:22.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Attendance.css",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Attendance.css",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\css\\Attendance.css",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Attendance.css",
+              "RelativeToolTip": "AMS\\wwwroot\\css\\Attendance.css",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAmwP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-15T04:44:27.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.js",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Login.js",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\js\\Login.js",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Login.js",
+              "RelativeToolTip": "AMS\\wwwroot\\js\\Login.js",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-13T15:25:40.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CoursesModels.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\CoursesModels.cs",
+              "RelativeDocumentMoniker": "AMS\\Models\\CoursesModels.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\CoursesModels.cs",
+              "RelativeToolTip": "AMS\\Models\\CoursesModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:42:49.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "AMS\\Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "AMS\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwDAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:40:54.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_TeachersLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_TeachersLayout.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Shared\\_TeachersLayout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_TeachersLayout.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Shared\\_TeachersLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T03:18:44.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Attendance.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Attendance\\Attendance.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Attendance\\Attendance.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Attendance\\Attendance.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Attendance\\Attendance.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T05:15:21.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Courses.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Courses\\Courses.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Courses\\Courses.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Courses\\Courses.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Courses\\Courses.cshtml",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAcwLUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-14T10:44:57.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Login\\Login.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T16:05:41.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Teachers.js",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Teachers.js",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\js\\Teachers.js",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Teachers.js",
+              "RelativeToolTip": "AMS\\wwwroot\\js\\Teachers.js",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAswIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-15T02:35:29.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Courses.js",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Courses.js",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\js\\Courses.js",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Courses.js",
+              "RelativeToolTip": "AMS\\wwwroot\\js\\Courses.js",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T10:43:40.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.css",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Login.css",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\css\\Login.css",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Login.css",
+              "RelativeToolTip": "AMS\\wwwroot\\css\\Login.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-13T17:16:35.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Teachers.css",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Teachers.css",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\css\\Teachers.css",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Teachers.css",
+              "RelativeToolTip": "AMS\\wwwroot\\css\\Teachers.css",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAmwGQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-15T02:20:02.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TeachersController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\TeachersController.cs",
+              "RelativeDocumentMoniker": "AMS\\Controllers\\TeachersController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\TeachersController.cs",
+              "RelativeToolTip": "AMS\\Controllers\\TeachersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T02:42:55.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_AttendanceLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_AttendanceLayout.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Shared\\_AttendanceLayout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_AttendanceLayout.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Shared\\_AttendanceLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-15T05:35:46.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_LoginLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Shared\\_LoginLayout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Shared\\_LoginLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T16:25:46.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_StudentLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_StudentLayout.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\Shared\\_StudentLayout.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\Shared\\_StudentLayout.cshtml",
+              "RelativeToolTip": "AMS\\Views\\Shared\\_StudentLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-14T06:09:26.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "AMS\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "AMS\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:05:04.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "AMS\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "AMS\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T16:58:20.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "AMS\\Controllers\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "AMS\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:13:38.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StudentModels.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\StudentModels.cs",
+              "RelativeDocumentMoniker": "AMS\\Models\\StudentModels.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\StudentModels.cs",
+              "RelativeToolTip": "AMS\\Models\\StudentModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T06:07:33.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "AMS\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "AMS\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T06:07:01.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TeachersModels.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\TeachersModels.cs",
+              "RelativeDocumentMoniker": "AMS\\Models\\TeachersModels.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\TeachersModels.cs",
+              "RelativeToolTip": "AMS\\Models\\TeachersModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T02:50:21.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Program.cs",
+              "RelativeDocumentMoniker": "AMS\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Program.cs",
+              "RelativeToolTip": "AMS\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T17:06:30.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ApiModels.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\ApiModels.cs",
+              "RelativeDocumentMoniker": "AMS\\Models\\ApiModels.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\ApiModels.cs",
+              "RelativeToolTip": "AMS\\Models\\ApiModels.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAxwBEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T04:42:37.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AttendanceModels.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\AttendanceModels.cs",
+              "RelativeDocumentMoniker": "AMS\\Models\\AttendanceModels.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\AttendanceModels.cs",
+              "RelativeToolTip": "AMS\\Models\\AttendanceModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:15:40.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Attendance.js",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Attendance.js",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\js\\Attendance.js",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Attendance.js",
+              "RelativeToolTip": "AMS\\wwwroot\\js\\Attendance.js",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAswLIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-15T04:44:49.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\Service\\ApiService.cs",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\Service\\ApiService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\Service\\ApiService.cs",
+              "RelativeToolTip": "AMS\\wwwroot\\Service\\ApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T04:40:49.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LoginModels.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\LoginModels.cs",
+              "RelativeDocumentMoniker": "AMS\\Models\\LoginModels.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\Models\\LoginModels.cs",
+              "RelativeToolTip": "AMS\\Models\\LoginModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T16:37:02.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "jquery.validate.js",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "RelativeToolTip": "AMS\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T10:47:03.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Student.js",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Student.js",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\js\\Student.js",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\js\\Student.js",
+              "RelativeToolTip": "AMS\\wwwroot\\js\\Student.js",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAcwI4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-14T06:10:59.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "background.png -  [English (United Kingdom)] - PNG [2956x1660, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\images\\background.png",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\images\\background.png",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\images\\background.png -  [English (United Kingdom)] - PNG [2956x1660, 24 bit, PNG]",
+              "RelativeToolTip": "AMS\\wwwroot\\images\\background.png -  [English (United Kingdom)] - PNG [2956x1660, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-05-14T05:39:14.935Z",
+              "EditorCaption": " -  [English (United Kingdom)] - PNG [2956x1660, 24 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Login.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Downloads\\Login.cshtml",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Login.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Downloads\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T16:21:03.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Login.css",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Login.css",
+              "RelativeDocumentMoniker": "AMS\\wwwroot\\css\\Login.css",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\AMS\\ESTIMO_AMS_DBTC\\Frontend\\AMS\\AMS\\wwwroot\\css\\Login.css",
+              "RelativeToolTip": "AMS\\wwwroot\\css\\Login.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-13T15:22:47.525Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

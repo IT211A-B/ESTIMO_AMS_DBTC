@@ -1,0 +1,271 @@
+﻿@model IEnumerable<AMS.Models.CoursesModels>
+@{
+    ViewData["Title"] = "Courses";
+    Layout = "~/Views/Shared/_CoursesLayout.cshtml";
+    ViewData["PageTitle"] = "Courses";
+    ViewData["ActivePage"] = "Courses";
+}
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+    <div class="left-nav">
+
+        <a href="#" class="logo">
+            <!-- Logo sa z-genkrai na OC nako -->
+            <img src="~/images/logo.png" alt="">
+        </a>
+
+        <h1 class="title">Z-GENKRAI</h1>
+
+    </div>
+
+    <div class="nav-links">
+        <a asp-controller="Attendance" asp-action="Attendance">Attendance</a>
+        <a asp-controller="Courses" asp-action="Courses">Courses</a>
+        <a asp-controller="Student" asp-action="Student">Student</a>
+        <a asp-controller="Teachers" asp-action="Teachers">Teachers</a>
+    </div>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main">
+
+    <div class="header">
+
+        <h1>COURSES</h1>
+
+        <button class="new-course-btn">
+            + NEW COURSE
+        </button>
+
+    </div>
+
+    <div class="courses-grid" id="coursesGrid">
+
+        <!-- CARD 1 -->
+
+        <div class="course-card">
+
+            <div class="course-top">
+
+                <div class="course-code">IT-201A</div>
+
+                <div class="course-title">
+                    WEB DEVELOPMENT
+                </div>
+
+            </div>
+
+            <div class="course-details">
+
+                <p>Mr. Alvin John</p>
+                <p>Saturday</p>
+                <p>8:00am - 12:00pm</p>
+
+            </div>
+
+            <div class="bottom">
+
+                <button class="manage-btn"
+                        onclick="editCourse(this)">
+                    MANAGE
+                </button>
+
+                <button class="delete-btn"
+                        onclick="deleteCourse(this)">
+                    DELETE
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="course-card">
+
+            <div class="course-top">
+
+                <div class="course-code">GEC-210A</div>
+
+                <div class="course-title">
+                    READINGS OF THE PHILIPPINE HISTORY
+                </div>
+
+            </div>
+
+            <div class="course-details">
+
+                <p>Ms. Marie</p>
+                <p>Tuesday & Thursday</p>
+                <p>2:00pm - 3:30pm</p>
+
+            </div>
+
+            <div class="bottom">
+
+                <button class="manage-btn"
+                        onclick="editCourse(this)">
+                    MANAGE
+                </button>
+
+                <button class="delete-btn"
+                        onclick="deleteCourse(this)">
+                    DELETE
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="course-card">
+
+            <div class="course-top">
+
+                <div class="course-code">IT-210A</div>
+
+                <div class="course-title">
+                    INFORMATION MANAGEMENT
+                </div>
+
+            </div>
+
+            <div class="course-details">
+
+                <p>Ms. Joan Maris Rosos</p>
+                <p>Tuesday & Thursday</p>
+                <p>4:00pm - 6:30pm</p>
+
+            </div>
+
+            <div class="bottom">
+
+                <button class="manage-btn"
+                        onclick="editCourse(this)">
+                    MANAGE
+                </button>
+
+                <button class="delete-btn"
+                        onclick="deleteCourse(this)">
+                    DELETE
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ADD COURSE CARD -->
+
+        <div class="course-card add-card"
+             onclick="openModal()">
+
+            <div class="add-course-box">
+
+                <div>+</div>
+                <div>ADD COURSE</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- MODAL -->
+
+<div class="modal" id="courseModal">
+
+    <div class="modal-content">
+
+        <h2>ADD NEW</h2>
+        <select id="courseCodeInput" 
+            name="CourseCode"> 
+            <option value="">Select Course Code</option>
+            <option value="IT-201A">IT-201A</option> 
+            <option value="GEC-210A">GEC-210A</option> 
+            <option value="IT-210A">IT-210A</option> 
+            <option value="STS-101">STS-101</option> 
+            <option value="NET-105">NET-105</option> 
+        </select>
+
+        <div class="form-group">
+
+            <label>COURSE</label>
+
+            <select id="courseSelect">
+
+                <option value="">Select Course</option>
+
+                <option value="STS">STS</option>
+                <option value="THEOLOGY">THEOLOGY</option>
+                <option value="NETWORKING">NETWORKING</option>
+                <option value="READINGS OF THE PHILIPPINE HISTORY">READINGS OF THE PHILIPPINE HISTORY</option>
+                <option value="INFORMATION MANAGEMENT">INFORMATION MANAGEMENT</option>
+                <option value="WEB APPLICATION">WEB APPLICATION</option>
+
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>TEACHER</label>
+
+            <select id="teacherSelect">
+
+                <option value="">Select Teacher</option>
+
+                <option value="Ma'am Amor">Ma'am Amor</option>
+                <option value="Fr. Keith">Fr. Keith</option>
+                <option value="Fr. Fidel">Fr. Fidel</option>
+                <option value="Mr. Alvin John & Ms. Chiara Canque">Mr. Alvin John & Ms. Chiara Canque</option>
+                <option value="Ms. Joan Maris Rosos">Ms. Joan Maris Rosos</option>
+                <option value="Ms. Marie Arrianne Diolingo">Ms. Marie Arrianne Diolingo</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+            <label>DAY</label>
+            <select id="dayInput"> 
+                <option value="">Select Day</option> 
+                <option value="Monday">Monday</option> 
+                <option value="Tuesday">Tuesday</option> 
+                <option value="Wednesday">Wednesday</option> 
+                <option value="Thursday">Thursday</option> 
+                <option value="Friday">Friday</option> 
+                <option value="Saturday">Saturday</option> 
+            </select>
+
+        <div class="form-group">
+
+            <label>TIME</label>
+
+            <input type="text"
+                   id="timeInput"
+                   placeholder="Enter Time">
+
+        </div>
+
+        <button class="submit-btn"
+                onclick="addCourse()">
+            SUBMIT
+        </button>
+            <button class="cancel-btn" 
+                onclick="closeModal()"> 
+            CANCEL 
+        </button>
+
+
+    </div>
+
+</div>

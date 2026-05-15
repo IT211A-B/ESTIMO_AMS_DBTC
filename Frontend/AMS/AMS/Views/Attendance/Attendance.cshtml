@@ -1,0 +1,257 @@
+﻿@model IEnumerable<AMS.Models.AttendanceModels>
+@{
+    ViewData["Title"] = "Attendance";
+    Layout = "~/Views/Shared/_AttendanceLayout.cshtml";
+    ViewData["PageTitle"] = "Attendance";
+    ViewData["ActivePage"] = "Attendance";
+}
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+    <div class="left-nav">
+
+        <a href="#" class="logo">
+            <!-- images na logo -->
+            <img src="~/images/logo.png" alt="">
+        </a>
+
+        <h1 class="title">Z-GENKRAI</h1>
+
+    </div>
+
+    <div class="nav-links">
+        <a asp-controller="Attendance" asp-action="Attendance">Attendance</a>
+        <a asp-controller="Courses" asp-action="Courses">Courses</a>
+        <a asp-controller="Student" asp-action="Student">Student</a>
+        <a asp-controller="Teachers" asp-action="Teachers">Teachers</a>
+    </div>
+
+</div>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <h2>QR CODE SCANNER</h2>
+
+        <div class="scanner-box">
+
+            <div class="scanner-target"></div>
+
+        </div>
+
+        <!-- COURSE -->
+
+        <div class="form-group">
+
+            <label>SELECT COURSE</label>
+
+            <select>
+
+                <option>BSIT</option>
+                <option>BSCS</option>
+                <option>BSCPE</option>
+
+            </select>
+
+        </div>
+
+        <!-- DATE -->
+
+        <div class="form-group">
+
+            <label>DATE</label>
+
+            <input type="date">
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <div class="top-bar">
+
+            <h1>ATTENDANCE</h1>
+
+            <button class="add-btn"
+                    onclick="openModal()">
+                + ADD ATTENDANCE
+            </button>
+
+        </div>
+
+        <!-- FILTERS -->
+
+        <div class="filters">
+
+            <select>
+                <option>All Students</option>
+            </select>
+
+            <select>
+                <option>All Courses</option>
+            </select>
+
+            <input type="date">
+
+            <input type="text"
+                   placeholder="Search Students">
+
+        </div>
+
+        <!-- TABLE -->
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>STUDENT ID</th>
+                    <th>NAME</th>
+                    <th>COURSE/YR LVL</th>
+                    <th>DATE</th>
+                    <th>TIME</th>
+                    <th>STATUS</th>
+                    <th>ACTIONS</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="attendanceTable">
+
+                <tr>
+
+                    <td>24064780</td>
+
+                    <td>
+                        ESTIMO, ZELON MATTHEW CADUCOY
+                    </td>
+
+                    <td>BSIT - 2ND YEAR</td>
+
+                    <td>05-03-26</td>
+
+                    <td>10:30AM</td>
+
+                    <td class="status-late">
+                        LATE
+                    </td>
+
+                    <td>
+
+                        <div class="actions">
+
+                            <i class="fa-solid fa-pen-to-square"
+                               onclick="editAttendance(this)">
+                            </i>
+
+                            <i class="fa-solid fa-eye"
+                               onclick="viewAttendance(this)">
+                            </i>
+
+                            <i class="fa-solid fa-trash"
+                               onclick="deleteAttendance(this)">
+                            </i>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<!-- MODAL -->
+
+<div class="modal" id="attendanceModal">
+
+    <div class="modal-content">
+
+        <h2>ADD ATTENDANCE</h2>
+
+        <div class="form-group">
+
+            <label>STUDENT ID</label>
+
+            <input type="text"
+                   id="studentId">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>NAME</label>
+
+            <input type="text"
+                   id="studentName">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>COURSE/YR LVL</label>
+
+            <input type="text"
+                   id="courseYear">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>DATE</label>
+
+            <input type="text"
+                   id="date">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>TIME</label>
+
+            <input type="text"
+                   id="time">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>STATUS</label>
+
+            <select id="status">
+
+                <option>PRESENT</option>
+                <option>LATE</option>
+                <option>ABSENT</option>
+
+            </select>
+
+        </div>
+
+        <button class="submit-btn"
+                onclick="addAttendance()">
+            SUBMIT
+        </button>
+
+    </div>
+
+</div>

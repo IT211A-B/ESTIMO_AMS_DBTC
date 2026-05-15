@@ -1,0 +1,240 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: bold;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background: #060941;
+    font-family: 'Judson', sans-serif;
+    color: white;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    height: 70px;
+    background: #11135c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.left-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.title {
+    font-family: 'Judson', serif;
+    color: white;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+    .nav-links a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        .nav-links a:hover {
+            color: #a4a8ff;
+        }
+
+/* MAIN */
+
+.main {
+    width: 100%;
+    height: calc(100vh - 70px);
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+    .header h1 {
+        font-size: 40px;
+    }
+
+.add-teacher-btn {
+    background: #3539A4;
+    border: none;
+    color: white;
+    padding: 14px 28px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    height: 80%;
+}
+
+/* LEFT CONTAINER */
+
+.left-container {
+    width: 320px;
+    background: #0E0F4D;
+    padding: 15px;
+}
+
+.teacher-image {
+    width: 180px;
+    height: 140px;
+    border: 2px solid #2c2cff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin: 0 auto; /* mo-center sa box */
+}
+
+    .teacher-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block; /* pwede sad cover */
+    } 
+    
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-size: 13px;
+        font-weight: bold;
+    }
+
+    .form-group input {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        outline: none;
+        background: #3539A4;
+        color: white;
+    }
+
+        .form-group input::placeholder {
+            color: #d9d9d9;
+        }
+
+.add-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #3539A4;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* RIGHT CONTAINER */
+
+.right-container {
+    flex: 1;
+    background: #0E0F4D;
+    padding: 15px;
+    overflow: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+}
+
+th {
+    background: #3539A4;
+    padding: 12px;
+    font-size: 13px;
+}
+
+td {
+    background: #2d31a0;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+    .actions i {
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+        .actions i:hover {
+            color: #c5c7ff;
+        }
+
+/* MODAL */
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    width: 400px;
+    background: #0E0F4D;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+    .modal-content h2 {
+        margin-bottom: 20px;
+    }
+
+    .modal-content p {
+        margin-bottom: 10px;
+    }
+
+.close-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    background: #3539A4;
+    color: white;
+    cursor: pointer;
+}

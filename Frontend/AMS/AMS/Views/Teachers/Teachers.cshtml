@@ -1,0 +1,139 @@
+﻿@model IEnumerable<AMS.Models.TeachersModels>
+@{
+    ViewData["Title"] = "Teachers";
+    Layout = "~/Views/Shared/_TeachersLayout.cshtml";
+    ViewData["PageTitle"] = "Teachers";
+    ViewData["ActivePage"] = "Teachers";
+}
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+    <div class="left-nav">
+
+        <a href="#" class="logo">
+
+            <!-- Name sa akong logo para ma connect sa akong images folder-->
+            <img src="~/images/logo.png" alt="">
+
+        </a>
+
+        <h1 class="title">Z-GENKRAI</h1>
+
+    </div>
+
+    <div class="nav-links">
+        <a asp-controller="Attendance" asp-action="Attendance">Attendance</a>
+        <a asp-controller="Courses" asp-action="Courses">Courses</a>
+        <a asp-controller="Student" asp-action="Student">Student</a>
+        <a asp-controller="Teachers" asp-action="Teachers">Teachers</a>
+    </div>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main">
+
+    <div class="header">
+
+        <h1>TEACHERS</h1>
+
+        <button class="add-teacher-btn">
+            + ADD TEACHER
+        </button>
+
+    </div>
+
+    <div class="container">
+
+        <!-- LEFT -->
+
+        <div class="left-container">
+
+            <!-- PICTURE -->
+
+            <div class="teacher-image">
+                <img src="/images/teacher.png" alt="Teacher">
+            </div>
+
+            <!-- FORM -->
+
+            <div class="form-group">
+                <label>TEACHER ID</label>
+                <input type="text" id="teacherId" placeholder="Enter Teacher ID">
+            </div>
+
+            <div class="form-group">
+                <label>FULLNAME</label>
+                <input type="text" id="fullname" placeholder="Enter Fullname">
+            </div>
+
+            <div class="form-group">
+                <label>EMAIL</label>
+                <input type="email" id="email" placeholder="Enter Email">
+            </div>
+
+            <div class="form-group">
+                <label>ASSIGNED COURSE/YR LVL</label>
+                <input type="text" id="course" placeholder="Enter Course/Yr Level">
+            </div>
+
+            <button class="add-btn" onclick="addTeacher()">
+                ADD TEACHER >
+            </button>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="right-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>TEACHER ID</th>
+                        <th>FULLNAME</th>
+                        <th>EMAIL</th>
+                        <th>ASSIGNED COURSE/YR LVL</th>
+                        <th>ACTIONS</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="teacherTable">
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- VIEW MODAL -->
+
+<div class="modal" id="viewModal">
+
+    <div class="modal-content">
+
+        <h2>TEACHER DETAILS</h2>
+
+        <p id="viewTeacherId"></p>
+        <p id="viewFullname"></p>
+        <p id="viewEmail"></p>
+        <p id="viewCourse"></p>
+
+        <button class="close-btn" onclick="closeModal()">
+            CLOSE
+        </button>
+
+    </div>
+
+</div>
